@@ -7,7 +7,11 @@ In this course we will be relying heavily on git. We will go over the basics of 
 
 [Pro Git](https://git-scm.com/book/en/v2) 
 
-### Setting up Your Repository
+#### Setting up Your Repository
 
 Use [this guide](https://github.com/va2330/appsec-fall22/wiki/Repository-Setup) to setup your repository. 
+
+## Assignment 1
+
+Assignment 1 is available [here](https://github.com/va2330/appsec-fall22/wiki/Assignment1).
 
