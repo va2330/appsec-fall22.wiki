@@ -1,0 +1,2 @@
+npm install github-wiki-sidebar -g
+github-wiki-sidebar --action=tutorial --git-push
