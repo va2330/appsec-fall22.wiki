@@ -26,7 +26,7 @@ $ cp -r appsec-fall22/assignment1 .
 ### Create a Virtual Environment
 
 **Note: if you are using `zsh`, change the instructions accordingly. **
-*TIP: Check the name of your shell using `echo "$SHELL"`.*
+>TIP: Check the name of your shell using `echo "$SHELL"`.*
 
 
 We use Python 3 in this course. It's always a good idea to create a separate virtual environment for each Python project regardless of the overlap between them. Create a virtual environment as follows:
@@ -116,8 +116,34 @@ Fix the code, write tests for more corner cases, check the result, and repeat un
 
 ## Submission
 
-Submit your code to the autograder here:
+* Commit your code to GitHub:
 
 ```
+git add <LIST OF FILES YOU WANT TO COMMIT SEPARATED BY SPACE>
+git commit -m "<MESSAGE IN DOUBLE QUOTES>"
+git push origin main
+```
 
+
+* Create a text file on your local machine namely `commit_hash.txt` and copy YOUR FULL COMMIT URL in it For example, the content of the file should look like this:
+
+```
+https://github.com/YOURUSERNAME/appsec-FA22/commit/1f707f4e66f0a09d3656f04g9317f1474e6d660b
+```
+
+You can get the full URL by going to the list of commits and clicking on a commit hash.
+If you use MacOS, make sure it's not a rich text file. 
+
+* Connect to NYU VPN to access the autograder website. 
+
+* Submit your **commit_hash.txt** file (plain text) with the target commit hash to the following Autograder project: 
+
+```
+https://ag.engineering.nyu.edu/web/project/1
+```
+
+* Make sure that the following users has been added as a collaborator to your repository so we can access and grade your assignment:
+
+```
+va2330
 ```
