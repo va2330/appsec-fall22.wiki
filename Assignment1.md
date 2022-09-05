@@ -1,8 +1,9 @@
-# Assignment 1 
+
 
 **NOTE: Assignment instructions are case-sensitive**
-**NOTE: The tasks for the assignments are purposefully burried in the instructinos. 
-READ THE INSTRUCTIONS CAREFULLY BEFORE START IMPLEMENTING**
+
+**NOTE: The tasks for the assignments are purposefully burried in the instructinos.** 
+**READ THE INSTRUCTIONS CAREFULLY BEFORE START IMPLEMENTING**
 
 ### Synopsis
 The goal of this assignment is to familiarize students with GitHub actions, Continuous Integration, assignment submission workflow and the Autograder.
