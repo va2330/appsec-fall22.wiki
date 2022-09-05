@@ -12,10 +12,10 @@ You should check that the following collaborators are added to your repository:
   *  **TBD**
 
 
-### Setting up Your Private Keys
+### Setting up Your Private Keys (or Tokens)
 
-To work efficiently with GitHub, you will need to set up your private keys. This will save you a lot of time throughout the semester. Try to create your SSH keys and add to your GitHub account using this tutorial from [GitHub's website](https://docs.github.com/en/authentication/connecting-to-github-with-ssh).
-Setting up ssh keys are **mandatory** becuase it saves times of the TAs too. 
+To work efficiently with GitHub, you will need to set up your private keys. This will save you a lot of time throughout the semester. Try to create your SSH keys and add to your GitHub account using this tutorial from [GitHub's website](https://docs.github.com/en/authentication/connecting-to-github-with-ssh). Alternatively you can add and use [tokens](https://docs.github.com/en/enterprise-server@3.4/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token). 
+Setting up ssh keys or tokens are **mandatory** becuase it saves times of the TAs too. 
 
 ### Adding Submodule
 
