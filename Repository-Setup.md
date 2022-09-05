@@ -15,6 +15,7 @@ You should check that the following collaborators are added to your repository:
 ### Setting up Your Private Keys
 
 To work efficiently with GitHub, you will need to set up your private keys. This will save you a lot of time throughout the semester. Try to create your SSH keys and add to your GitHub account using this tutorial from [GitHub's website](https://docs.github.com/en/authentication/connecting-to-github-with-ssh).
+Setting up ssh keys are **mandatory** becuase it saves times of the TAs too. 
 
 ### Adding Submodule
 
