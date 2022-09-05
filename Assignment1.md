@@ -3,6 +3,7 @@
 **NOTE: Assignment instructions are case-sensitive**
 
 **NOTE: The tasks for the assignments are purposefully burried in the instructinos.** 
+
 **READ THE INSTRUCTIONS CAREFULLY BEFORE START IMPLEMENTING**
 
 ### Synopsis
