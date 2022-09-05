@@ -3,13 +3,12 @@
 ### Create Your GitHub Account
 Create a GitHub account with your **NYU email** [here](https://github.com/join) if you don't have one already.
 
-### Create and Configure a Repository for Application Security
-You should create a **PRIVATE** repository on called `appsec-$TERM`, where `$TERM` is something like `SP21` or `FA22`. For example, for Fall 2022, your repo name should be `appsec-FA22`. Note that this is the name that is referred to as `<yourreponame>` in the section below. If you don't comply with this naming, the Autograder will fail to clone your repo for grading. 
+### Application Security Repository
+You will be invited to a **PRIVATE** repository called `appsec-<USERNAME>`, where `<USERNAME>` is your username, e.g., `appsec-va2330`. Note that this is the name that is referred to as `<yourreponame>` in the section below. 
   
 ### Adding Collaborators
-You should add course staff as a collaborator to your repository, to make the collaboration smoother:
-  *  **va2330** 
-  *  **TBD**
+You should check that the following collaborators are added to your repository:
+  *  **na2799**
   *  **TBD**
 
 
