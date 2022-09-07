@@ -150,3 +150,11 @@ https://ag.engineering.nyu.edu/web/project/1
 ```
 va2330
 ```
+
+
+## Grading
+
+* CI passing in Github: 20 points 
+* Tests passing in Autograder: 100 points
+* Total: 120 points
+* Grade weight of the assignment is available in Brightspace

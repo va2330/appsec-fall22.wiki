@@ -5,11 +5,6 @@ Create a GitHub account with your **NYU email** [here](https://github.com/join) 
 
 ### Application Security Repository
 You will be invited to a **PRIVATE** repository called `appsec-<USERNAME>`, where `<USERNAME>` is your username, e.g., `appsec-va2330`. Note that this is the name that is referred to as `<yourreponame>` in the section below. 
-  
-### Adding Collaborators
-You should check that the following collaborators are added to your repository:
-  *  **na2799**
-  *  **TBD**
 
 
 ### Setting up Your Private Keys (or Tokens)
