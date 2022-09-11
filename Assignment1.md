@@ -145,12 +145,6 @@ If you use MacOS, make sure it's not a rich text file.
 https://ag.engineering.nyu.edu/web/project/1
 ```
 
-* Make sure that the following users has been added as a collaborator to your repository so we can access and grade your assignment:
-
-```
-va2330
-```
-
 
 ## Grading
 
