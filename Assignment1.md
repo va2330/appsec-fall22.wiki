@@ -128,10 +128,10 @@ git push origin main
 ```
 
 
-* Create a text file on your local machine namely `commit_hash.txt` and copy YOUR FULL COMMIT URL in it For example, the content of the file should look like this:
+* Create a text file on your local machine namely `commit_url.txt` and copy YOUR FULL COMMIT URL in it For example, the content of the file should look like this:
 
 ```
-https://github.com/YOURUSERNAME/appsec-FA22/commit/1f707f4e66f0a0973656f14g9317f1474e6d660b
+https://github.com/AppSec-FA22/appsec-YOURUSERNAME/commit/1f707f4e66f0a0973656f14g9317f1474e6d660b
 ```
 
 You can get the full URL by going to the list of commits and clicking on a commit hash.
@@ -139,7 +139,7 @@ If you use MacOS, make sure it's not a rich text file.
 
 * Connect to NYU VPN to access the autograder website. 
 
-* Submit your `commit_hash.txt` file (plain text) with the target commit hash to the following Autograder project: 
+* Submit your `commit_url.txt` file (plain text) with the target commit hash to the following Autograder project: 
 
 ```
 https://ag.engineering.nyu.edu/web/project/1
