@@ -33,8 +33,11 @@ There is one file in the `assignment2` folder which will be used in this assignm
 
 ```
 $ ls
-template
+template_test.fuzz
+template.fuzz
+.gitignore
 ```
+
 
 ### Implementing the FuzGen
 
@@ -241,7 +244,10 @@ https://ag.engineering.nyu.edu/web/project/2
 
 ## Grading
 
-* CI passing in Github: 20 points 
-* Tests passing in Autograder: 100 points
-* Total: 120 points
+This assignment is fully graded in the autograder:
+* Argument handling: 15 points 
+* Boolean generator: 15 points
+* Character generator: 15 points
+* fuzzer: 55 points
+* Total: 100 points
 * Grade weight of the assignment is available in Brightspace
