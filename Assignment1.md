@@ -27,7 +27,7 @@ $ cp -r appsec-fall22/assignment1 .
 
 ### Create a Virtual Environment
 
-**Note: if you are using `zsh`, change the instructions accordingly. **
+**Note: if you are using `zsh`, change the instructions accordingly.**
 >TIP: Check the name of your shell using `echo "$SHELL"`.*
 
 
