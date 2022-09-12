@@ -117,6 +117,8 @@ Uncomment the commented test, then commit and push. Did you notice any change to
 **IMPORTANT NOTE: You are not allowed to use the change the logic. The target function should implement a merge sort. While codes are automatically graded, they will be checked and if the logic is changed, you will have to resubmit assignment with late submisison penalty**
 Fix the code, write tests for more corner cases, check the result, and repeat until you are confident the code is perfectly working.
 
+**Tip: your code should remove duplicates when merging the arrays.**
+
 ## Submission
 
 * Commit your code to GitHub:
