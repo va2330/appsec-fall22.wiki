@@ -39,30 +39,39 @@ template.fuzz
 ```
 
 
-### Implementing the FuzGen
+### Implementing the FuzzGen
 
-Your goal is to implement a naive mutation-based fuzzer in `C` called FuzGen. FuzGen will read the input file given to you and will change the file and add characters using a specific guideline. The output of FuzGen should be deterministic and you should read and follow this guideline to make sure of that.  
+Your goal is to implement a naive mutation-based fuzzer in `C` called FuzzGen. FuzzGen will read the input file given to you and will change the file and add characters using a specific guideline. The output of FuzzGen should be deterministic and you should read and follow this guideline to make sure of that.  
+#### Compilation
+
+Assuming that you are writing this assignment in a single compilation unit called `fuzzgen.c `, use the following command to compile your code (otherwise modify the command accordingly):
+
+```
+$ gcc fuzzgen.c -Wall -Wextra -Werror -o fuzzgen
+```
+
+This command surfaces the warnings (which in most of the cases will cause undefined behaviors) so that you can fix them. The generated executable is called `fuzzgen`. 
 
 #### Part 0: Argument Handling
 
-The program you write is called `fuzgen` and should support 3 modes: `bgen`, `cgen` and `fuzzer`. We will discuss each of these in the following sections.
+The program you write is called `fuzzgen` and should support 3 modes: `bgen`, `cgen` and `fuzzer`. We will discuss each of these in the following sections. All of the calls to the program with wrong arguments should print the usage message to `stderr` (find out how) and end up with a non-zero exist code. 
 
-When you run the program with no arguments, it should print the main usage message:
+When you run the program with no arguments, it should print the main usage message (the indents and the spaces between args and descriptions are `\t` character, e.g. `        \tbgen\tGenerates a number of booleans based on a probability and a seed.`):
 
 ```
 $ ./fuzzgen
-Usage: fuzgen <command> [<args>]
+Usage: fuzzgen <command> [<args>]
 modes of the program (i.e., commands):
         bgen    Generates a number of booleans based on a probability and a seed.
         cgen    Generates a number of characters based on a seed.
-        fuzz  Generates a new fuzzed template baesd on a seed, an iteration, a probability and a given template.
+        fuzz    Generates a new fuzzed template based on a seed, an iteration, a probability and a given template.
 ```
 
 Running the program in `bgen` mode should show the following message:
 
 ```
 $ ./fuzzgen bgen
-Usage: fuzgen bgen <seed> <probability> <count>
+Usage: fuzzgen bgen <seed> <probability> <count>
         seed            Seed of the random number generator.
         probability     Probability of generating "true".
         count           Number of genreated booleans.
@@ -72,7 +81,7 @@ Running the program in `cgen` mode should show the following message:
 
 ```
 $ ./fuzzgen cgen
-Usage: fuzgen cgen <seed> <count>
+Usage: fuzzgen cgen <seed> <count>
         seed            Seed of the random number generator.
         count           Number of genreated random characters.
 ```
@@ -81,17 +90,17 @@ Running the program in `fuzz` mode should show the following message:
 
 ```
 $ ./fuzzgen fuzz
-Usage: fuzgen fuzz <seed> <iterations> <probability> <filename>
+Usage: fuzzgen fuzz <seed> <iterations> <probability> <filename>
         seed                    Seed of the random number generator.
         iterations              Number of iterations to run the fuzzer.
         probability             Probability of over-writing a character.
         filename                Name of the template file.
 ```
 
-All of these commands should accept the correct number of arguments. For example, if you run `fuzgen cgen` which takes 2 arguments and pass 3 or more arguments, it should print the same usage message:
+All of these commands should accept the correct number of arguments. For example, if you run `fuzzgen cgen` which takes 2 arguments and pass 3 or more arguments, it should print the same usage message:
 ```
 $ ./fuzzgen cgen 4 4 44 4
-Usage: fuzgen cgen <seed> <count>
+Usage: fuzzgen cgen <seed> <count>
         seed            Seed of the random number generator.
         count           Number of genreated random characters.
 ```
@@ -100,7 +109,7 @@ Your code will be tested for argument handling.
 
 #### Part 1: Probability-based Boolean Generator
 
-In this mode, FuzGen will set the seed based on the first argument (Google and read about how to set the random number generator seed in `C`). To make sure the output of FuzGen is deterministic, boolean is picked by the following statement:
+In this mode, FuzzGen will set the seed based on the first argument (Google and read about how to set the random number generator seed in `C`). To make sure the output of FuzzGen is deterministic, boolean is picked by the following statement:
 
 ```
 ...
@@ -178,7 +187,7 @@ Next pick: {
 
 The fuzz mode of the program takes to following paramters:
 ```
-Usage: fuzgen fuzz <seed> <iterations> <probability> <filename>
+Usage: fuzzgen fuzz <seed> <iterations> <probability> <filename>
 ```
 We already talked about `seed` argument. The `iterations` arguments determines how many iterations your program performs the fuzzing tasks (tasks are mentioned next in this section). The `filename` is a template file your program should read and perform some operation on its content in the memory.
 
