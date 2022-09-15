@@ -2,9 +2,9 @@
 
 **NOTE: Assignment instructions are case-sensitive**
 
-**NOTE: The tasks for the assignments are purposefully burried in the instructinos.** 
+**NOTE: The tasks for the assignments are purposefully buried in the instructions.** 
 
-**READ THE INSTRUCTIONS CAREFULLY BEFORE START IMPLEMENTING**
+**READ THE INSTRUCTIONS CAREFULLY BEFORE STARTING IMPLEMENTING**
 
 ### Synopsis
 The goal of this assignment is to familiarize students with GitHub actions, Continuous Integration, assignment submission workflow and the Autograder.
@@ -98,7 +98,7 @@ As you can see one test is passing.
 
 ### GitHub Actions
 
-We get to know basics of GitHub Actions in this assignment. You can read about GitHub Actions [here](https://docs.github.com/en/actions/quickstart).
+We get to know the basics of GitHub Actions in this assignment. You can read about GitHub Actions [here](https://docs.github.com/en/actions/quickstart).
 
 **Move (do not copy)** the action file to the correct location with the correct name (based on the action link above) and add/commit/push your new files. If you go to the "Action" tab in GitHub you should see the status of your CI build/test which should be passing. Alternatively, you can see the status/result of the CI in the main page of your repo just next to your commit's hash:
 
@@ -114,7 +114,7 @@ Uncomment the commented test, then commit and push. Did you notice any change to
 
 ### Fix the Code
 
-**IMPORTANT NOTE: You are not allowed to use the change the logic. The target function should implement a merge sort. While codes are automatically graded, they will be checked and if the logic is changed, you will have to resubmit assignment with late submisison penalty**
+**IMPORTANT NOTE: You are not allowed to use the change the logic. The target function should implement a merge sort. While codes are automatically graded, they will be checked and if the logic is changed, you will have to resubmit the assignment with a late submission penalty**
 Fix the code, write tests for more corner cases, check the result, and repeat until you are confident the code is perfectly working.
 
 **Tip: your code should remove duplicates when merging the arrays.**
