@@ -2,9 +2,9 @@
 
 **NOTE: Assignment instructions are case-sensitive**
 
-**NOTE: The tasks for the assignments are purposefully burried in the instructinos.** 
+**NOTE: Some of the tasks for the assignments are purposefully buried in the instructions.** 
 
-**READ THE INSTRUCTIONS CAREFULLY BEFORE START IMPLEMENTING**
+**READ THE INSTRUCTIONS CAREFULLY BEFORE STARTING IMPLEMENTING**
 
 ### Synopsis
 The goal of this assignment is to familiarize students with fuzzing.
@@ -50,11 +50,11 @@ Assuming that you are writing this assignment in a single compilation unit calle
 $ gcc fuzzgen.c -Wall -Wextra -Werror -o fuzzgen
 ```
 
-This command surfaces the warnings (which in most of the cases will cause undefined behaviors) so that you can fix them. The generated executable is called `fuzzgen`. 
+This command surfaces the warnings (which in most cases will cause undefined behaviors) so that you can fix them. The generated executable is called `fuzzgen`. 
 
 #### Part 0: Argument Handling
 
-The program you write is called `fuzzgen` and should support 3 modes: `bgen`, `cgen` and `fuzzer`. We will discuss each of these in the following sections. All of the calls to the program with wrong arguments should print the usage message to `stderr` (find out how) and end up with a non-zero exist code. 
+The program you write is called `fuzzgen` and should support 3 modes: `bgen`, `cgen` and `fuzzer`. We will discuss each of these in the following sections. All of the calls to the program with wrong arguments should print the usage message to `stderr` (find out how) and end up with a non-zero exit code. 
 
 When you run the program with no arguments, it should print the main usage message (the indents and the spaces between args and descriptions are `\t` character, e.g. `        \tbgen\tGenerates a number of booleans based on a probability and a seed.`):
 
@@ -83,7 +83,7 @@ Running the program in `cgen` mode should show the following message:
 $ ./fuzzgen cgen
 Usage: fuzzgen cgen <seed> <count>
         seed            Seed of the random number generator.
-        count           Number of genreated random characters.
+        count           Number of generated random characters.
 ```
 
 Running the program in `fuzz` mode should show the following message:
@@ -102,7 +102,7 @@ All of these commands should accept the correct number of arguments. For example
 $ ./fuzzgen cgen 4 4 44 4
 Usage: fuzzgen cgen <seed> <count>
         seed            Seed of the random number generator.
-        count           Number of genreated random characters.
+        count           Number of generated random characters.
 ```
 
 Your code will be tested for argument handling.
@@ -117,7 +117,7 @@ In this mode, FuzzGen will set the seed based on the first argument (Google and 
 ...
 ```
 
-Let's try to generate 10 booleans with probability of 50% and setting the seed to 10. Your program should create an output like this: 
+Let's try to generate 10 booleans with a probability of 50% and set the seed to 10. Your program should create an output like this: 
 
 ```
 ./fuzzgen bgen 10 0.5 10
@@ -185,19 +185,19 @@ Next pick: {
 
 **Before starting on this task, you have to make sure the previous two tasks are done and working flawlessly.**
 
-The fuzz mode of the program takes to following paramters:
+The fuzz mode of the program takes to following parameters:
 ```
 Usage: fuzzgen fuzz <seed> <iterations> <probability> <filename>
 ```
-We already talked about `seed` argument. The `iterations` arguments determines how many iterations your program performs the fuzzing tasks (tasks are mentioned next in this section). The `filename` is a template file your program should read and perform some operation on its content in the memory.
+We already talked about `seed` argument. The `iterations` arguments determine how many iterations your program performs the fuzzing tasks (tasks are mentioned next in this section). The `filename` is a template file your program should read and perform some operation on its content in the memory.
 
-After running the fuzzer, it will read the file and in each iteration it will try to change all the characters in the file by a probability indicated by the `probability` argument. Note that this is all happening in memory and not on disk. After every 500 iterations, the fuzzer will add a random string, that is generated using the random character generator in task 2, to a random location from the content of the template. 
+After running the fuzzer, it will read the file and in each iteration, it will try to change all the characters in the file by a probability indicated by the `probability` argument. Note that this is all happening in memory and not on disk. After every 500 iterations, the fuzzer will add a random string, that is generated using the random character generator in task 2, to a random location from the content of the template. 
 
 Finally, the fuzzer will save the mutated file to the same folder as `template_new.fuzz`
 
-You have to make sure your fuzzer is working in a deterministic mannger, i.e., if you run the program multiple times, you should still get the same result despite all the random functions (randomness is determined by the seed argument).
+You have to make sure your fuzzer is working in a deterministic manner, i.e., if you run the program multiple times, you should still get the same result despite all the random functions (randomness is determined by the seed argument).
 
-Here's an example with a test template. We run the fuzzer with 1 iteration and probability of 10% for changing the content. We check the exit code of the program which is `0` meaning that program finished with no error, and check the output stored in `template_new.fuzz`:
+Here's an example with a test template. We run the fuzzer with 1 iteration and a probability of 10% for changing the content. We check the exit code of the program which is `0` meaning that the program finished with no error, and check the output stored in `template_new.fuzz`:
 
 ```
 $ cat template_test.fuzz
