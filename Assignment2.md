@@ -191,7 +191,7 @@ Usage: fuzzgen fuzz <seed> <iterations> <probability> <filename>
 ```
 We already talked about `seed` argument. The `iterations` arguments determine how many iterations your program performs the fuzzing tasks (tasks are mentioned next in this section). The `filename` is a template file your program should read and perform some operation on its content in the memory.
 
-After running the fuzzer, it will read the file and in each iteration, it will try to change all the characters in the file by a probability indicated by the `probability` argument. Note that this is all happening in memory and not on disk. After every 500 iterations, the fuzzer will add a random string, that is generated using the random character generator in task 2, to a random location from the content of the template. 
+After running the fuzzer, it will read the file and in each iteration, it will try to change all the characters in the file by a probability indicated by the `probability` argument. Note that this is all happening in memory and not on disk. After every 500 iterations, the fuzzer will add a random string of length 20, that is generated using the random character generator built in task 2. This random string will be added to a random location in the template.
 
 Finally, the fuzzer will save the mutated file to the same folder as `template_new.fuzz`
 
