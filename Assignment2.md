@@ -245,7 +245,7 @@ If you use MacOS, make sure it's not a rich text file.
 
 * Connect to NYU VPN to access the autograder website. 
 
-* Submit your `commit_hash.txt` file (plain text) with the target commit hash to the following Autograder project: 
+* Submit your `commit_url.txt` file (plain text) with the target commit hash to the following Autograder project: 
 
 ```
 https://ag.engineering.nyu.edu/web/project/2
