@@ -234,7 +234,7 @@ git push origin main
 ```
 
 
-* Create a text file on your local machine namely `commit_hash.txt` and copy YOUR FULL COMMIT URL in it For example, the content of the file should look like this:
+* Create a text file on your local machine namely `commit_url.txt` and copy YOUR FULL COMMIT URL in it For example, the content of the file should look like this:
 
 ```
 https://github.com/YOURUSERNAME/appsec-FA22/commit/1f707f4e66f0a09a365ef14g9317f0174e6d660b
