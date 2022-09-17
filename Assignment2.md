@@ -56,15 +56,15 @@ This command surfaces the warnings (which in most cases will cause undefined beh
 
 The program you write is called `fuzzgen` and should support 3 modes: `bgen`, `cgen` and `fuzzer`. We will discuss each of these in the following sections. All of the calls to the program with wrong arguments should print the usage message to `stderr` (find out how) and end up with a non-zero exit code. 
 
-When you run the program with no arguments, it should print the main usage message (the indents and the spaces between args and descriptions are `\t` character, e.g. `        \tbgen\tGenerates a number of booleans based on a probability and a seed.`):
+When you run the program with no arguments, it should print the main usage message (the indent is just a space character and the message should not include a `\t` character):
 
 ```
 $ ./fuzzgen
 Usage: fuzzgen <command> [<args>]
 modes of the program (i.e., commands):
-        bgen    Generates a number of booleans based on a probability and a seed.
-        cgen    Generates a number of characters based on a seed.
-        fuzz    Generates a new fuzzed template based on a seed, an iteration, a probability and a given template.
+ bgen: Generates a number of booleans based on a probability and a seed.
+ cgen: Generates a number of characters based on a seed.
+ fuzz: Generates a new fuzzed template based on a seed, an iteration, a probability and a given template.
 ```
 
 Running the program in `bgen` mode should show the following message:
@@ -72,9 +72,9 @@ Running the program in `bgen` mode should show the following message:
 ```
 $ ./fuzzgen bgen
 Usage: fuzzgen bgen <seed> <probability> <count>
-        seed            Seed of the random number generator.
-        probability     Probability of generating "true".
-        count           Number of genreated booleans.
+ seed: Seed of the random number generator.
+ probability: Probability of generating "true".
+ count: Number of genreated booleans.
 ```
 
 Running the program in `cgen` mode should show the following message:
@@ -82,8 +82,8 @@ Running the program in `cgen` mode should show the following message:
 ```
 $ ./fuzzgen cgen
 Usage: fuzzgen cgen <seed> <count>
-        seed            Seed of the random number generator.
-        count           Number of generated random characters.
+ seed: Seed of the random number generator.
+ count: Number of generated random characters.
 ```
 
 Running the program in `fuzz` mode should show the following message:
@@ -91,18 +91,18 @@ Running the program in `fuzz` mode should show the following message:
 ```
 $ ./fuzzgen fuzz
 Usage: fuzzgen fuzz <seed> <iterations> <probability> <filename>
-        seed                    Seed of the random number generator.
-        iterations              Number of iterations to run the fuzzer.
-        probability             Probability of over-writing a character.
-        filename                Name of the template file.
+ seed: Seed of the random number generator.
+ iterations: Number of iterations to run the fuzzer.
+ probability: Probability of over-writing a character.
+ filename: Name of the template file.
 ```
 
 All of these commands should accept the correct number of arguments. For example, if you run `fuzzgen cgen` which takes 2 arguments and pass 3 or more arguments, it should print the same usage message:
 ```
 $ ./fuzzgen cgen 4 4 44 4
 Usage: fuzzgen cgen <seed> <count>
-        seed            Seed of the random number generator.
-        count           Number of generated random characters.
+ seed: Seed of the random number generator.
+ count: Number of generated random characters.
 ```
 
 Your code will be tested for argument handling.
