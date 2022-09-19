@@ -74,7 +74,7 @@ $ ./fuzzgen bgen
 Usage: fuzzgen bgen <seed> <probability> <count>
  seed: Seed of the random number generator.
  probability: Probability of generating "true".
- count: Number of genreated booleans.
+ count: Number of booleans to generate.
 ```
 
 Running the program in `cgen` mode should show the following message:
