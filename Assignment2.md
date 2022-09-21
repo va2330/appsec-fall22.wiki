@@ -195,7 +195,7 @@ After running the fuzzer, it will read the file **from end to start** and in eac
 
 Finally, the fuzzer will save the mutated file to the same folder as `template_new.fuzz`
 
-You have to make sure your fuzzer is working in a deterministic manner, i.e., if you run the program multiple times, you should still get the same result despite all the random functions (randomness is determined by the seed argument).
+You have to make sure your fuzzer is working in a deterministic manner, i.e., if you run the program multiple times, you should still get the same result despite all the random functions (randomness is determined by the seed argument). For this reason, you can test your code's output against [this binary](https://drive.google.com/file/d/1-K2d0R5VGJ9PShrEpHlXWucoYHn367-N/view?usp=sharing) which is an implementation of this assignment. 
 
 Here's an example with a test template. We run the fuzzer with 1 iteration and a probability of 10% for changing the content. We check the exit code of the program which is `0` meaning that the program finished with no error, and check the output stored in `template_new.fuzz`:
 
