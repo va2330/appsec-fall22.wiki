@@ -7,7 +7,7 @@
 **READ THE INSTRUCTIONS CAREFULLY BEFORE STARTING IMPLEMENTING**
 
 ### Synopsis
-The goal of this assignment is to familiarize students with Berkeley Packet Filter (BPF and eBPF).
+The goal of this assignment is to familiarize students with Berkeley Packet Filter (BPF/eBPF).
 
 ## Preparation
 
@@ -87,6 +87,7 @@ while True:
 
 ### Profiler Requirements
 
+[This user doc](https://github.com/iovisor/bcc/blob/master/docs/reference_guide.md) is extremely helpful for this assignment. 
 The requirements for the profiler is as follows:
 
 * The profilers terminates in two ways:
@@ -94,15 +95,25 @@ The requirements for the profiler is as follows:
     2) With keyboard interrupt, i.e., Ctrl + C
 * After termination (whether with keyboard interrupt or with timeout), the profiler writes the information to a file called `stats.txt` in the following format:
     ```
-    profile:
+    stats:
     number of non-bash processes: ?
+    number of SYS folders: ?
+    number of opened p-files: ?
     ```
 * Next we will review how each line is calculated:
   * `number of non-bash processes`: is the number of created processes that their task name is not `bash`. For example, the `ls` command (followed by Enter) in a terminal would be a bash task, but `mkdir` and `man` have different task names. (regardless of running it as a sudo or non-sudo command).
-  *  `number of created SYS folders`:  is the number of created folders that are called `SYS` (regardless of the path they are created in). 
-  *  
+  *  `number of created SYS folders`:  is the number of created folders that are called `SYS` (case sensitive) regardless of the path they are created in, e.g. `/opt/SYS` or `/usr/lib/SYS`.
+  *  `number of opened p-files` is the number of files that are opened and their name starts with `p` and have either `.txt` or `.sh` extension, e.g., `p111.txt`, `proc.sh`.
+
+You can check the available syscalls to use at this path: `/sys/kernel/debug/tracing/events/syscalls`, i.e., use `ls` to see what syscalls are available, filter them based on your need to find those that fits your bpf filter and select between them. Finally, create sample files and write other programs to test your profiler. For example, create a test file called `p123.txt` and write another c program that opens a file using this:  
+
+```
+fptr = open("./p123.txt", O_RDONLY, 0644);
+```
 
 ## Submission
+
+This assignment is graded manually. 
 
 * Commit your code to GitHub:
 
@@ -112,25 +123,16 @@ git commit -m "<MESSAGE IN DOUBLE QUOTES>"
 git push origin main
 ```
 
-
-* Create a text file on your local machine namely `commit_url.txt` and copy YOUR FULL COMMIT URL in it For example, the content of the file should look like this:
+Submit your commit url to Brightspace, e.g.: 
 
 ```
 https://github.com/YOURUSERNAME/appsec-FA22/commit/1f707f4e66f0a09a365ef14g9317f0174e6d660b
 ```
 
-You can get the full URL by going to the list of commits and clicking on a commit hash.
-If you use MacOS, make sure it's not a rich text file. 
-
-* Connect to NYU VPN to access the autograder website. 
-
-* Submit your `commit_url.txt` file (plain text) with the target commit hash to the following Autograder project: 
-
-```
-https://ag.engineering.nyu.edu/web/project/3
-```
 
 ## Grading
 
-This assignment is fully graded in the autograder:
-* 
+* Termination: 10 points 
+* Process count: 30 points
+* Folders count: 30 points
+* p-file count: 30 points
