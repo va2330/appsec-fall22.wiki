@@ -114,7 +114,7 @@ fptr = open("./p123.txt", O_RDONLY, 0644);
 
 ## Submission
 
-This assignment is graded manually. 
+**This assignment is graded manually. Therefore when you submit it to the autograder, you wouldn't get any grade on the spot.**
 
 * Commit your code to GitHub:
 
@@ -124,11 +124,23 @@ git commit -m "<MESSAGE IN DOUBLE QUOTES>"
 git push origin main
 ```
 
-Submit your commit url to Brightspace, e.g.: 
+* Create a text file on your local machine namely `commit_url.txt` and copy YOUR FULL COMMIT URL in it For example, the content of the file should look like this:
 
 ```
 https://github.com/YOURUSERNAME/appsec-FA22/commit/1f707f4e66f0a09a365ef14g9317f0174e6d660b
 ```
+
+You can get the full URL by going to the list of commits and clicking on a commit hash.
+If you use MacOS, make sure it's not a rich text file. 
+
+* Connect to NYU VPN to access the autograder website. 
+
+* Submit your `commit_url.txt` file (plain text) with the target commit hash to the following Autograder project: 
+
+```
+https://ag.engineering.nyu.edu/web/project/3
+```
+
 
 
 ## Grading
