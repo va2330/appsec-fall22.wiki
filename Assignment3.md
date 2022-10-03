@@ -15,7 +15,7 @@ You are strongly encouraged to heavily rely on their user doc and examples that 
 
 ### Development Environment
 
-Since your script directly interacts with the Kernel and for the sake of consistency, we are not using autograder for this assignment. Instead, you will run your code in an Ubuntu 18 virtual machine (Virtual Box). You can install your own virtual machine, or you can use this prepared Ubuntu 18.04 box (the password for the VM is the same as the username). Note that even with this box, you will need to install the required packages. 
+Since your script directly interacts with the Kernel and for the sake of consistency, we are not using autograder for this assignment. Instead, you will run your code in an Ubuntu 18 virtual machine (Virtual Box). You can prepare and install your virtual machine, or you can use [this vanilla Ubuntu 18.04 box](https://drive.google.com/file/d/1kdZQJTvlz43yfl0w1nMhhWfOvTto1GY9/view?usp=sharing) (the password for the VM is the same as the username). Note that even with this box, you will need to install the required packages. 
 
 ### Prepare the Virtual Machine and Run `bcc`
  
