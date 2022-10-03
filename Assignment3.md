@@ -103,7 +103,7 @@ The profilers terminate in two ways:
 * Next we will review how each line is calculated:
   * `number of non-bash processes`: is the number of created processes whose task name is not `bash`. For example, the `ls` command (followed by pressing Enter) in a terminal would be a bash task, but `mkdir` and `man` have different task names. (regardless of running it as a sudo or non-sudo command).
   *  `number of created SYS folders`:  is the number of created folders that are called `SYS` (case sensitive) regardless of the path they are created in, e.g. `/opt/SYS` or `/usr/lib/SYS`.
-  *  `number of opened p-files` is the number of files that are opened and their name starts with `p` and has either `.txt`` or `.sh` extension, e.g., `p111.txt`, `proc.sh`.
+  *  `number of opened p-files` is the number of files that are opened and their name starts with `p` and has either `.txt`` or `.sh` extension, e.g., `p111.txt`, `proc.sh` (you can rely on `sys_enter_openat` syscall for this task).
 
 You can check the available syscalls to use at this path: `/sys/kernel/debug/tracing/events/syscalls`, i.e., use `ls` to see what syscalls are available, filter them based on your need to find those that fit your BPF filter and select between them. Finally, create sample files and write other programs to test your profiler. For example, create a test file called `p123.txt` and write another c program that opens a file using this:  
 
