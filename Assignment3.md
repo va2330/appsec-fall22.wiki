@@ -7,7 +7,8 @@
 **READ THE INSTRUCTIONS CAREFULLY BEFORE STARTING IMPLEMENTING**
 
 ### Synopsis
-The goal of this assignment is to familiarize students with Berkeley Packet Filter (BPF/eBPF). This assignment is mainly based on the `bcc` python module which simplfies the BPF programming significantly. You are strongly encouraged to heavily rely on their user doc and examples that are available [here](https://github.com/iovisor/bcc/blob/master/INSTALL.md#ubuntu---binary). 
+The goal of this assignment is to familiarize students with Berkeley Packet Filter (BPF/eBPF). This assignment is mainly based on the `bcc` python module which simplifies the BPF programming significantly. What you need to write in this assignment is much easier than what we reviewed in the slides during the class. Yet, you should still be familiar with that material for the midterm. 
+You are strongly encouraged to heavily rely on their user doc and examples that are available [here](https://github.com/iovisor/bcc/blob/master/INSTALL.md#ubuntu---binary). 
 
 ## Preparation
 
