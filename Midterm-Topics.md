@@ -32,6 +32,7 @@
 * Cloud security data best practices
 
 ## Web Security
+
 * Fundamentals: visiting a webpage, URL anatomy, Web threat model
 * Attacks: XSS types (reflective, stored, DOM-based), CSRF, clickjacking
 * Cookies: authentication & usecase, HttpOnly
