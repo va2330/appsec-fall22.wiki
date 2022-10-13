@@ -8,14 +8,14 @@
 
 ### Synopsis
 The goal of this assignment is to familiarize students with Berkeley Packet Filter (BPF/eBPF). This assignment is mainly based on the `bcc` python module which simplifies the BPF programming significantly. What you need to write in this assignment is much easier than what we reviewed in the slides during the class. Yet, you should still be familiar with that material for the midterm. 
-You are strongly encouraged to heavily rely on their user doc and examples that are available [here](https://github.com/iovisor/bcc/blob/master/INSTALL.md#ubuntu---binary). 
+You are strongly encouraged to rely heavily on their user doc and examples that are available [here](https://github.com/iovisor/bcc/blob/master/INSTALL.md#ubuntu---binary). 
 
 ## Preparation
 
 
 ### Development Environment
 
-Since your script directly interacts with the Kernel and for the sake of consistency, we are not using autograder for this assignment. Instead, you will run your code in an Ubuntu 18 virtual machine (Virtual Box). You can prepare and install your virtual machine, however, you should be aware that there are some issues in installing `bcc` that you should consider.  Given our limited time, we cannot help you troubleshoot `bcc` installation, however, a VM is prepared for you that has `bcc` installed. You can download [this Ubuntu 18.04 box with preinstalled bcc](https://drive.google.com/file/d/1ygFUjoTDZSlpN5J5y-yaDaSPfFev9bNz/view?usp=sharing) (the password for the VM is the same as the username). After unziping the file, you can use [this guide](https://hiberstack.com/how-to-import-vdi-in-oracle-virtualbox/) to import the `.vdi` file into virtualbox.
+Since your script directly interacts with the Kernel and for consistency, we are not using autograder for this assignment. Instead, you will run your code in an Ubuntu 18 virtual machine (Virtual Box). You can prepare and install your virtual machine, however, you should be aware that there are some issues in installing `bcc` that you should consider.  Given our limited time, we cannot help you troubleshoot `bcc` installation, however, a VM is prepared for you that has `bcc` installed. You can download [this Ubuntu 18.04 box with preinstalled bcc](https://drive.google.com/file/d/11NDIdttbhWJUjTGvTEiyCwUFwjDHzFQx/view?usp=sharing) (the password for the VM is the same as the username). You can use [this guide](https://hiberstack.com/how-to-import-vdi-in-oracle-virtualbox/) to import the `.vdi` file into VirtualBox.
 
 ### Prepare the Virtual Machine and Run `bcc`
  
@@ -102,7 +102,7 @@ while True:
     number of opened p-files: ?
     ```
 * Next we will review how each line is calculated:
-  * `number of non-bash processes`: is the number of created processes whose task name is not `bash`. For example, the `ls` command (followed by pressing Enter) in a terminal would be a bash task, but the `man` command have a different task name. (regardless of running it as a sudo or non-sudo command).
+  * `number of non-bash processes`: is the number of created processes whose task name is not `bash`. For example, the `ls` command (followed by pressing Enter) in a terminal would be a bash task, but the `man` command has a different task name. (regardless of running it as a sudo or non-sudo command).
   *  `number of created SYS folders`:  is the number of created folders that are called `SYS` (case sensitive) regardless of the path they are created in, e.g. `/opt/SYS` or `/usr/lib/SYS`.
   *  `number of opened p-files` is the number of files that are opened and their name starts with `p` and has either `.txt` or `.sh` extension, e.g., `p111.txt`, `proc.sh` (you can rely on `sys_enter_openat` syscall for this task). Note that simply opening a file in a text editor like `vim` won't trigger this system call (read the next paragraph). Also in C, `fopen()` doesn't call the target syscall but `open()` directly calls the system call.  
 
