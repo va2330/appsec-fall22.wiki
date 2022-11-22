@@ -13,9 +13,9 @@ The goal of this assignment is to familiarize students with the fundamentals of 
 
 ###  Binary
 
-In this lab you will work on a binary called `bomb` which should be defused in multiple phases with different passwords. You are supposed to extract the passwords from the binary. 
+In this assignment, you will work on a binary called `bomb` which should be defused in multiple phases with different passwords. You are supposed to extract the passwords from the binary. 
 
-Each student will work on their individualized binary. To download your binary, connect to NYU VPN, then go to `ag.poly.edu:15213` enter your **NetID** and email address. Your netID will show up in the scoreboard and we will use that to grade your assignment. The scoreboard is available at `ag.poly.edu:15213/scoreboard`.
+Each student will work on their individualized binary. To download your binary, connect to NYU VPN, then go to `ag.poly.edu:15213` and enter your **NetID** and email address. Your netID will show up in the scoreboard and we will use that to grade your assignment. The scoreboard is available at `ag.poly.edu:15213/scoreboard`.
 
 ### Tools & Environment
  
@@ -27,7 +27,7 @@ You can use the reverse engineering tool of your choosing. Some tools that can b
 
 ## Report
 
-30% of the grade of this assignment is for the report: 
+25% of the grade of this assignment is for the report: 
 - Make sure to update your report WHILE you are working on the binary. 
 - Make sure to include screenshots where necessary. 
 - If you performed some calculations on the paper, include that as well. 
@@ -54,7 +54,7 @@ While a lot of resources and well-written cheat sheets are available for radare2
 
 **This assignment is graded manually. Therefore when you submit it to the autograder, you wouldn't get any grade on the spot.**
 
-* Commit your report to GitHub to assignment5 folder (create the folder):
+* Commit your report to GitHub to the assignment5 folder (create the folder):
 
 ```
 git add <LIST OF FILES YOU WANT TO COMMIT SEPARATED BY SPACE>
@@ -83,7 +83,7 @@ https://ag.engineering.nyu.edu/web/project/5
 
 ## Grading
 
-* First phase: 15%
+* First phase: 25%
 * Second phase: 25%
-* Third phase: 30%
-* Report: 30%
+* Third phase: 25%
+* Report: 25%
