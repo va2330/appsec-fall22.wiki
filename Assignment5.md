@@ -19,6 +19,8 @@ Each student will work on their individualized binary. To download your binary, 
  
  **Important Note**: the binary of this assignment is an ELF binary and only runs in Linux. You can use the same virtual machine you used for Assignment 3. Your machine should have access to the Internet so that the binary can reach the server. 
 
+ **Important Note**: your machine should have access to the Internet and should be connected to NYU VPN so that the binary can reach the server. 
+
  **Important Note**: if you lose your binary for any reason, you will most probably have to start from scratch because your second binary will differ. 
 
 You can use the reverse engineering tool of your choosing. Some tools that can be used for this assignment are [radare2](https://rada.re/n/radare2.html), [Ghidra](https://ghidra-sre.org/), `IDA Pro` (paid), [Cutter](https://cutter.re/), [OllyDbg](https://www.ollydbg.de/download.htm), [x64dbg](https://x64dbg.com/), etc. 
