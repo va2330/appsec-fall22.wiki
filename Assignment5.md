@@ -1,5 +1,3 @@
-
-
 **NOTE: Assignment instructions are case-sensitive**
 
 **NOTE: Some of the tasks for the assignments are purposefully buried in the instructions.** 
@@ -15,7 +13,7 @@ The goal of this assignment is to familiarize students with the fundamentals of 
 
 In this assignment, you will work on a binary called `bomb` which should be defused in multiple phases with different passwords. You are supposed to extract the passwords from the binary. 
 
-Each student will work on their individualized binary. To download your binary, connect to NYU VPN, then go to `ag.poly.edu:15213` and enter your **NetID** and email address. Your netID will show up in the scoreboard and we will use that to grade your assignment. The scoreboard is available at `ag.poly.edu:15213/scoreboard`.
+Each student will work on their individualized binary. To download your binary, connect to NYU VPN, then go to `ag.poly.edu:15213` and enter your **NetID** and email address. Your netID will show up in the scoreboard and we will use that to grade your assignment. The scoreboard is available at `ag.poly.edu:15213/scoreboard`. 
 
 ### Tools & Environment
  
