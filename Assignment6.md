@@ -9,48 +9,44 @@ The goal of this assignment is to familiarize students with the fundamentals of 
 
 ## Preparation
 
-**IMPORTANT NOTE:** The malware sample in this 
+**IMPORTANT NOTE:** The malware sample in this assignment is a real malware. DO NOT ATTEMPT TO INSTALL IT ON YOUR PHONE. 
 
-###  Binary
+###  Malware Sample
 
-In this assignment, you will work on a binary called `bomb` which should be defused in multiple phases with different passwords. You are supposed to extract the passwords from the binary. 
+**THIS IS A REAL PIECE OF MALWARE.**
 
-Each student will work on their individualized binary. To download your binary, connect to NYU VPN, then go to `ag.poly.edu:15213` and enter your **NetID** and email address. Your netID will show up in the scoreboard and we will use that to grade your assignment. The scoreboard is available at `ag.poly.edu:15213/scoreboard`. 
+**DO NOT ATTEMPT TO INSTALL IT ON YOUR PHONE AND ONLY ANALYZE IT WITH YOUR COMPUTER**. 
+
+You can download the malware sample from [here](https://drive.google.com/file/d/1hSnPhcUfYrHJ6dxhNA5uGJfBFQPp9GYX/view?usp=sharing).
 
 ### Tools & Environment
- 
- **Important Note**: the binary of this assignment is an ELF binary and only runs in Linux. You can use the same virtual machine you used for Assignment 3. Your machine should have access to the Internet so that the binary can reach the server. 
 
- **Important Note**: your machine should have access to the Internet and should be connected to NYU VPN so that the binary can reach the server. 
+You install the [jadx](https://github.com/skylot/jadx) (GUI version) and load the apk file in it for analysis. 
 
- **Important Note**: if you lose your binary for any reason, you will most probably have to start from scratch because your second binary will differ. 
+## Analysis
 
-You can use the reverse engineering tool of your choosing. Some tools that can be used for this assignment are [radare2](https://rada.re/n/radare2.html), [Ghidra](https://ghidra-sre.org/), `IDA Pro` (paid), [Cutter](https://cutter.re/), [OllyDbg](https://www.ollydbg.de/download.htm), [x64dbg](https://x64dbg.com/), etc. 
+Your report will contain the answer to the following questions. Analyze the malware according to the instructions to answer each question in your report: 
 
-## Report
+1) Find the `AndroidManifest.xml` file and checkout the permissions. By just looking at the permissions, try to come up with at least 3 possible malicious behaviors that this malware may have. **Your answer does not need to be correct as we will figure out the behavior of the malware eventually.** 
 
-25% of the grade of this assignment is for the report: 
-- Make sure to update your report WHILE you are working on the binary. 
-- Make sure to include screenshots where necessary. 
-- If you performed some calculations on the paper, include that as well. 
+2) There is an intent indicated in the manifest file. What is the name of the intent and do some research to see what it does? 
 
-## `radare2` mini Cheat Sheet
+3) Now that you know what that intent is, you can look look into the code for any piece of code that performs an action based on that intent. You can use the `Text Search` button in `JADX GUI` for this purpose. This is the questions that takes the most time from you. So here's some hints:
+    - Some useful keywords are `Recevie` and `Intent` (case sensitive). Your goal is to find a function that performs some action. You can assume that the function is a `public` function. Use regex search based on this information to find the target function. 
+    - You can make sure you are in the right function by checking this behavior: in the target function some information is being processed to be collected. You will see some string manipulation that uses linebreak in the target function. 
+4) There is another function called at the end of the target function. Analyze that and figure out where it is being sent (what's the address) and what's the parameter format for the the remote malicious server. 
+5) Based on your analysis, what's your conclusion on the behvaior of the malware? 
+6) Finally, if you wanted to create an automated approach to detect such malware, what would you do (describe the suggested system in at least 250 words). 
 
-While a lot of resources and well-written cheat sheets are available for radare2 online (such as [this](https://github.com/radareorg/radare2/blob/master/doc/intro.md) or [that](https://scoding.de/uploads/r2_cs.pdf)), we will outline the commands that were used in the demo session on Nov 15, 2022:
+## Report & Grading
 
-- Radare2 command is `r2`.
-- Open a file in radare2 using `r2 <BINARY>`.
-- Inside radare2, you can use `aaa` to perform analysis on the binary. Alternatively, you can open the binary using `r2 -A <BINARY>` to immediately analyze upon opening it.
-- Using the `?` goes a long way. radare2 is self-documented and you can get a lot of information about a command and its subcommands using `?`. 
-- You can get a list of functions using `afl`.
-- You can navigate (seek) to an address or a symbol using `s <ADDRESS>` or `s <SYMBOL>`.
-- You can print the disassembly at the current address using `pdf`. You can directly print a symbol using `pdf @<symbol>`. 
-- You can enter the visual mode using `V` (Upper letter) and switch modes using `p` (lower letter). The most useful view is the one that shows the registers on the top (even though you are not running the binary in debug mode).
-- When in Visual mode, you can press another `V` (upper letter) and you will get into the visual graph mode. 
-- You can use `q` at any point to quit a view/page/program.
-- Whenever you are stuck at any window press `?` or `q`. 
-- Using pen and paper during analysis goes a long way.
-- Finally, make sure to use Ed-Discussion to ask questions.  
+100% of the grade of this assignment is for the report: 
+- Make sure to answer questions in the same order that is presented above.
+- Make sure to answer all questions in full. 
+
+Rubric: 
+- Question 1 - 5: 15% each (75% total)
+- Question 6: 25%
 
 ## Submission
 
@@ -78,14 +74,7 @@ If you use MacOS, make sure it's not a rich text file.
 * Submit your `commit_url.txt` file (plain text) with the target commit hash to the following Autograder project: 
 
 ```
-https://ag.engineering.nyu.edu/web/project/5
+https://ag.engineering.nyu.edu/web/project/6
 ```
 
 
-
-## Grading
-
-* First phase: 25%
-* Second phase: 25%
-* Third phase: 25%
-* Report: 25%
