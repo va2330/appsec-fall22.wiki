@@ -9,7 +9,7 @@ The goal of this assignment is to familiarize students with the fundamentals of 
 
 ## Preparation
 
-**IMPORTANT NOTE:** The malware sample in this assignment is a real malware. DO NOT ATTEMPT TO INSTALL IT ON YOUR PHONE. 
+**IMPORTANT NOTE:** The malware sample in this assignment is real malware. DO NOT ATTEMPT TO INSTALL IT ON YOUR PHONE. 
 
 ###  Malware Sample
 
@@ -21,21 +21,21 @@ You can download the malware sample from [here](https://drive.google.com/file/d/
 
 ### Tools & Environment
 
-You install the [jadx](https://github.com/skylot/jadx) (GUI version) and load the apk file in it for analysis. 
+You install the [jadx](https://github.com/skylot/jadx) (GUI version) and load the APK file in it for analysis. 
 
 ## Analysis
 
 Your report will contain the answer to the following questions. Analyze the malware according to the instructions to answer each question in your report: 
 
-1) Find the `AndroidManifest.xml` file and checkout the permissions. By just looking at the permissions, try to come up with at least 3 possible malicious behaviors that this malware may have. **Your answer does not need to be correct as we will figure out the behavior of the malware eventually.** 
+1) Find the `AndroidManifest.xml` file and check out the permissions. By just looking at the permissions, try to come up with at least 3 possible malicious behaviors that this malware may have. **Your answer does not need to be correct as we will figure out the behavior of the malware eventually.** 
 
-2) There is an intent indicated in the manifest file. What is the name of the intent and do some research to see what it does? 
+2) There is an intent indicated in the manifest file. What is the name of the intent do some research to see what it does. 
 
-3) Now that you know what that intent is, you can look look into the code for any piece of code that performs an action based on that intent. You can use the `Text Search` button in `JADX GUI` for this purpose. This is the questions that takes the most time from you. So here's some hints:
+3) Now that you know what that intent is, you can look into the code for any piece of code that performs an action based on that intent. You can use the `Text Search` button in the `JADX GUI` for this purpose. This is the question that takes the most time from you. So here are some hints:
     - Some useful keywords are `Recevie` and `Intent` (case sensitive). Your goal is to find a function that performs some action. You can assume that the function is a `public` function. Use regex search based on this information to find the target function. 
-    - You can make sure you are in the right function by checking this behavior: in the target function some information is being processed to be collected. You will see some string manipulation that uses linebreak in the target function. 
-4) There is another function called at the end of the target function. Analyze that and figure out where it is being sent (what's the address) and what's the parameter format for the the remote malicious server. 
-5) Based on your analysis, what's your conclusion on the behvaior of the malware? 
+    - You can make sure you are in the right function by checking this behavior: in the target function, some information is being processed to be collected. You will see some string manipulation that uses linebreak in the target function. 
+4) There is another function called at the end of the target function. Analyze that and figure out where it is being sent (what's the address) and what's the parameter format for the remote malicious server. 
+5) Based on your analysis, what's your conclusion on the behavior of the malware? 
 6) Finally, if you wanted to create an automated approach to detect such malware, what would you do (describe the suggested system in at least 250 words). 
 
 ## Report & Grading
@@ -45,7 +45,7 @@ Your report will contain the answer to the following questions. Analyze the malw
 - Make sure to answer all questions in full. 
 
 Rubric: 
-- Question 1 - 5: 15% each (75% total)
+- Questions 1 - 5: 15% each (75% total)
 - Question 6: 25%
 
 ## Submission
@@ -67,7 +67,7 @@ https://github.com/YOURUSERNAME/appsec-FA22/commit/1f707f4e66f0a09a365ef14g9317f
 ```
 
 You can get the full URL by going to the list of commits and clicking on a commit hash.
-If you use MacOS, make sure it's not a rich text file. 
+If you use macOS, make sure it's not a rich text file. 
 
 * Connect to NYU VPN to access the autograder website. 
 
