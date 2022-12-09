@@ -17,7 +17,7 @@ The goal of this assignment is to familiarize students with the fundamentals of 
 
 **DO NOT ATTEMPT TO INSTALL IT ON YOUR PHONE AND ONLY ANALYZE IT WITH YOUR COMPUTER**. 
 
-You can download the malware sample from [here](https://drive.google.com/file/d/1hSnPhcUfYrHJ6dxhNA5uGJfBFQPp9GYX/view?usp=sharing).
+You can download the malware sample from [here](https://drive.google.com/file/d/1ZXgesURDcIIzKbwZlp3NSZOHwdiT2Meg/view?usp=share_link). The password for the zip file is `Malware@AppSec2022`.
 
 ### Tools & Environment
 
